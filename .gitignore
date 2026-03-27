@@ -56,6 +56,12 @@ coverage/
 # yarn.lock
 # package-lock.json
 
+# TypeScript
+*.tsbuildinfo
+
+# Vite cache
+node_modules/.vite/
+
 # Playwright
 playwright-report/
 test-results/
