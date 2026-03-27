@@ -56,6 +56,10 @@ coverage/
 # yarn.lock
 # package-lock.json
 
+# Playwright
+playwright-report/
+test-results/
+
 # Misc
 *.pem
 .cache/
